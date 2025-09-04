@@ -1,0 +1,1 @@
+HARD=1 python train_joint_model.py --train_data_list data/train_list.txt --val_data_list data/val_list.txt --data_root data --epochs 10000 --val_freq 120 --patience 3 --batch_size 32 --output_dir output/TransRefiner --lr 3.5e-5  --lambda_skel 1.5 --lambda_skin 1.5 --use_approx_normals 1 --pretrain 1
