@@ -1,1 +1,1 @@
-HARD=1 python predict_joint_model.py --predict_data_list data/test_list.txt --data_root data --pretrained_model output/TransRefiner-finetune/checkpoint_epoch_2360.pkl --predict_output_dir predict_joint/Transrefiner_resume_12360 --use_approx_normals 1
+HARD=1 python predict_joint_model.py --predict_data_list data/test_list.txt --data_root data --pretrained_model output/TransRefiner-finetune/checkpoint_epoch_2240.pkl --predict_output_dir predict_joint/Transrefiner_resume_12240 --use_approx_normals 1
