@@ -2,9 +2,6 @@ import jittor as jt
 import numpy as np
 
 class FourierEmbedder(jt.Module):
-    """
-    Jittor re-implementation of the PyTorch FourierEmbedder shown above.
-    """
     def __init__(self,
                  num_freqs: int = 8,
                  logspace: bool = True,
@@ -22,7 +19,6 @@ class FourierEmbedder(jt.Module):
         if include_pi:
             frequencies *= np.pi
 
-        # register_buffer -> 不参与优化但保存到 state_dict
         self.frequencies = jt.array(frequencies).stop_grad()
         self.include_input = include_input
         self.num_freqs = num_freqs

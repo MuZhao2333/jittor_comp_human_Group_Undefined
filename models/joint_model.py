@@ -1,8 +1,13 @@
 import jittor as jt
 from jittor import nn
 from jittor.contrib import concat
+#==============================================================
 from PCT.misc.ops import knn_point, index_points
 from PCT.networks.cls.pct import sample_and_group
+# We use the same implementation as Point Cloud Transformer
+# The code is from https://github.com/MenghaoGuo/PCT
+#==============================================================
+
 from models.transformer_block import ResidualAttentionBlock,ResidualCrossAttentionBlock
 from models.FourierEmbedder import FourierEmbedder 
 
